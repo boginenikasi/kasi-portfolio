@@ -3,41 +3,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kasi's Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Navigation -->
-  
-<!-- NAVIGATION HEADER -->
 <header class="site-header">
-
   <nav class="navbar">
+    <a href="#home" class="logo">KASI<span>.</span></a>
 
-    <a href="#home" class="logo">
-      KASI<span>.</span>
-    </a>
-
-    <!-- Mobile hamburger button -->
-    <button
-      class="menu-toggle"
-      id="menuToggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-controls="navLinks"
-      aria-expanded="false"
-    >
+    <button class="menu-toggle" id="menuToggle"
+      type="button" aria-label="Open navigation menu"
+      aria-controls="navLinks" aria-expanded="false">
       <span></span>
       <span></span>
       <span></span>
     </button>
 
-    <!-- Navigation links -->
     <div class="nav-links" id="navLinks">
-
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -46,25 +30,17 @@
       <a href="#education">Education</a>
       <a href="#resume">Resume</a>
       <a href="#contact">Contact</a>
-
     </div>
-
   </nav>
-
 </header>
 
+<main>
 
-  <main>
-    <!-- Home -->
-    
 <!-- HOME SECTION -->
+
 <section id="home" class="hero">
-
   <div class="hero-content">
-
-    <p class="greeting">
-      WELCOME TO MY PORTFOLIO
-    </p>
+    <p class="greeting">WELCOME TO MY PORTFOLIO</p>
 
     <h1>
       Hi, I'm
@@ -90,105 +66,66 @@
     </p>
 
     <div class="hero-buttons">
-
-      <a href="#projects" class="btn">
-        Explore My Projects
-      </a>
-
-      <a href="#contact" class="btn btn-outline">
-        Get In Touch
-      </a>
-
+      <a href="#projects" class="btn">Explore My Projects</a>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
     </div>
 
     <div class="social-links">
-      <a href="https://github.com/"
-         target="_blank"
-         rel="noopener noreferrer">
-        GitHub
-      </a>
+      <a href="https://github.com/" target="_blank"
+         rel="noopener noreferrer">GitHub</a>
 
       <a href="https://www.linkedin.com/in/kasi-bogineni-b73219328/"
-         target="_blank"
-         rel="noopener noreferrer">
-        LinkedIn
-      </a>
+         target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </div>
-
   </div>
 
-  
-<div class="hero-visual" aria-hidden="true">
+  <div class="hero-visual" aria-hidden="true">
+    <div class="floating-monitor">
+      <div class="monitor-screen">
+        <div class="monitor-topbar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="file-name">portfolio.js</span>
+        </div>
 
-  <div class="floating-monitor">
-
-    <div class="monitor-screen">
-
-      <div class="monitor-topbar">
-        <span class="dot red"></span>
-        <span class="dot yellow"></span>
-        <span class="dot green"></span>
-        <span class="file-name">portfolio.js</span>
+        <div class="monitor-code">
+          <p><span class="code-purple">const</span> developer = {</p>
+          <p>&nbsp;&nbsp;name: <span class="code-green">"Kasi Pavan"</span>,</p>
+          <p>&nbsp;&nbsp;role: <span class="code-green">"QA Engineer"</span>,</p>
+          <p>&nbsp;&nbsp;skills: [</p>
+          <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"Cybersecurity"</span>,</p>
+          <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"Machine Learning"</span></p>
+          <p>&nbsp;&nbsp;]</p>
+          <p>};</p>
+        </div>
       </div>
 
-      <div class="monitor-code">
-        <p><span class="code-purple">const</span> developer = {</p>
-        <p>&nbsp;&nbsp;name: <span class="code-green">"Kasi Pavan"</span>,</p>
-        <p>&nbsp;&nbsp;role: <span class="code-green">"QA Engineer"</span>,</p>
-        <p>&nbsp;&nbsp;skills: [</p>
-        <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"Cybersecurity"</span>,</p>
-        <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"Machine Learning"</span></p>
-        <p>&nbsp;&nbsp;]</p>
-        <p>};</p>
-      </div>
-
+      <div class="monitor-neck"></div>
+      <div class="monitor-base"></div>
     </div>
-
-    <div class="monitor-neck"></div>
-    <div class="monitor-base"></div>
-
   </div>
-
-</div>
-
-
 </section>
 
+<!-- ABOUT SECTION -->
 
-    <!-- About -->
-    
-<!-- About Me -->
-
-<!-- ABOUT ME SECTION -->
 <section id="about" class="content-section about-section">
-
   <div class="section-heading">
     <p class="section-label">GET TO KNOW ME</p>
     <h2>About <span>Me</span></h2>
-    <p>
-      My professional background, technical
-      expertise, and passion for innovation.
-    </p>
+    <p>My professional background, technical expertise, and passion for innovation.</p>
   </div>
 
   <div class="about-container">
-
     <div class="about-image">
       <div class="profile-card">
-
         <div class="profile-initials">PK</div>
-
         <p>QA | Cybersecurity | AI</p>
-
       </div>
     </div>
 
     <div class="about-content">
-
-      <h3>
-        Hello! I'm
-        <span>Kasi Pavan Kalyan Bogineni.</span>
-      </h3>
+      <h3>Hello! I'm <span>Kasi Pavan Kalyan Bogineni.</span></h3>
 
       <p>
         I'm a Quality Assurance professional
@@ -232,7 +169,6 @@
       </p>
 
       <div class="about-highlights">
-
         <div class="highlight">
           <span>3+</span>
           <p>Years of QA Experience</p>
@@ -247,31 +183,19 @@
           <span>AI</span>
           <p>Security Research</p>
         </div>
-
       </div>
 
-      <a href="#experience" class="btn">
-        View My Experience
-      </a>
-
+      <a href="#experience" class="btn">View My Experience</a>
     </div>
-
   </div>
-
 </section>
 
+<!-- SKILLS SECTION -->
 
-
-    <!-- Skills -->
-    
-<!-- TECHNICAL SKILLS -->
 <section id="skills" class="content-section skills-section">
-
   <div class="section-heading">
     <p class="section-label">MY TECHNICAL EXPERTISE</p>
-
     <h2>Technical <span>Skills</span></h2>
-
     <p>
       Tools, technologies, and methodologies
       I use in software testing, quality
@@ -281,11 +205,9 @@
 
   <div class="skills-grid">
 
-    <!-- Programming -->
     <div class="skill-card">
       <div class="skill-icon">💻</div>
       <h3>Programming & Scripting</h3>
-
       <div class="skill-tags">
         <span>Java</span>
         <span>Python</span>
@@ -294,11 +216,9 @@
       </div>
     </div>
 
-    <!-- QA -->
     <div class="skill-card">
       <div class="skill-icon">🧪</div>
       <h3>Quality Assurance & Testing</h3>
-
       <div class="skill-tags">
         <span>Functional Testing</span>
         <span>Regression Testing</span>
@@ -309,11 +229,9 @@
       </div>
     </div>
 
-    <!-- Automation -->
     <div class="skill-card">
       <div class="skill-icon">⚙️</div>
       <h3>Testing & Automation Tools</h3>
-
       <div class="skill-tags">
         <span>Selenium</span>
         <span>Postman</span>
@@ -325,11 +243,9 @@
       </div>
     </div>
 
-    <!-- Databases -->
     <div class="skill-card">
       <div class="skill-icon">🗄️</div>
       <h3>Databases & Validation</h3>
-
       <div class="skill-tags">
         <span>SQL Server</span>
         <span>NoSQL</span>
@@ -338,11 +254,9 @@
       </div>
     </div>
 
-    <!-- Development Tools -->
     <div class="skill-card">
       <div class="skill-icon">🛠️</div>
       <h3>Development & Collaboration</h3>
-
       <div class="skill-tags">
         <span>Git</span>
         <span>GitHub</span>
@@ -355,11 +269,9 @@
       </div>
     </div>
 
-    <!-- Security -->
     <div class="skill-card">
       <div class="skill-icon">🔐</div>
       <h3>Cybersecurity & Research</h3>
-
       <div class="skill-tags">
         <span>CAN Bus Security</span>
         <span>Intrusion Detection</span>
@@ -369,11 +281,9 @@
       </div>
     </div>
 
-    <!-- Methodologies -->
     <div class="skill-card">
       <div class="skill-icon">📋</div>
       <h3>Development Methodologies</h3>
-
       <div class="skill-tags">
         <span>SDLC</span>
         <span>Agile</span>
@@ -383,11 +293,9 @@
       </div>
     </div>
 
-    <!-- Cloud -->
     <div class="skill-card">
       <div class="skill-icon">☁️</div>
       <h3>Cloud & Platforms</h3>
-
       <div class="skill-tags">
         <span>AWS</span>
         <span>Microsoft Services</span>
@@ -397,15 +305,11 @@
     </div>
 
   </div>
-
 </section>
 
-
-    <!-- Projects -->
-    
 <!-- PROJECTS SECTION -->
-<section id="projects" class="content-section projects-section">
 
+<section id="projects" class="content-section projects-section">
   <div class="section-heading">
     <p class="section-label">MY WORK</p>
     <h2>Featured <span>Projects</span></h2>
@@ -417,27 +321,17 @@
 
   <div class="projects-container">
 
-    <!-- PROJECT 1: GAN Intrusion Detection -->
     <article class="project-card">
       <div class="project-image">
-        <img
-        src="images/ev.jpeg"
-        alt="Automotive Cybersecurity Project"
-        class="project-main-image"
-        loading="lazy"
-        >
+        <img src="images/ev.jpeg"
+             alt="Automotive Cybersecurity Project"
+             class="project-main-image" loading="lazy">
       </div>
 
       <div class="project-info">
+        <p class="project-category">MACHINE LEARNING / CYBERSECURITY</p>
 
-        <p class="project-category">
-          MACHINE LEARNING / CYBERSECURITY
-        </p>
-
-        <h3>
-          GAN-Based Intrusion Detection System
-          for Automotive Networks
-        </h3>
+        <h3>GAN-Based Intrusion Detection System for Automotive Networks</h3>
 
         <p class="project-description">
           Collaborated with my PhD professor
@@ -456,17 +350,9 @@
         <div class="project-achievements">
           <h4>Key Highlights</h4>
           <ul>
-            <li>
-              Used real-world automotive CAN bus data
-            </li>
-            <li>
-              Developed a GAN-based anomaly
-              detection approach
-            </li>
-            <li>
-              Built a working prototype demonstrating
-              real-time anomaly detection
-            </li>
+            <li>Used real-world automotive CAN bus data</li>
+            <li>Developed a GAN-based anomaly detection approach</li>
+            <li>Built a working prototype demonstrating real-time anomaly detection</li>
           </ul>
         </div>
 
@@ -478,50 +364,31 @@
         </div>
 
         <div class="project-links">
-          <!-- Add GitHub link when available -->
-          <span class="project-link-pending">
-            Repository link coming soon
-          </span>
+          <span class="project-link-pending">Repository link coming soon</span>
         </div>
-
       </div>
     </article>
 
-    <!-- PROJECT 2: Website Security -->
     <article class="project-card">
-
       <div class="project-image">
-        <img
-          src="images/web-security.png"
-          alt="Web vulnerability assessment and hardening project"
-          loading="lazy"
-          onerror="this.style.display='none'"
-        >
-        <div class="project-placeholder">
+        <img src="images/web-security.png"
+             alt="Web vulnerability assessment and hardening project"
+             loading="lazy" onerror="this.style.display='none'">
 
+        <div class="project-placeholder">
           <div class="project-image">
-            <img
-            src="images/web.jpeg"
-            alt="Web Application Security Project"
-            class="project-main-image"
-            loading="lazy"
-            >
+            <img src="images/web.jpeg"
+                 alt="Web Application Security Project"
+                 class="project-main-image" loading="lazy">
           </div>
-          
           <p>Web Application Security</p>
         </div>
       </div>
 
       <div class="project-info">
+        <p class="project-category">WEB SECURITY / VULNERABILITY ASSESSMENT</p>
 
-        <p class="project-category">
-          WEB SECURITY / VULNERABILITY ASSESSMENT
-        </p>
-
-        <h3>
-          Web Vulnerability Prevention
-          &amp; Website Hardening
-        </h3>
+        <h3>Web Vulnerability Prevention &amp; Website Hardening</h3>
 
         <p class="project-description">
           Conducted security assessments on a live
@@ -540,18 +407,9 @@
         <div class="project-achievements">
           <h4>Key Highlights</h4>
           <ul>
-            <li>
-              Performed website vulnerability
-              assessments
-            </li>
-            <li>
-              Reviewed authentication, configuration,
-              and access controls
-            </li>
-            <li>
-              Implemented security fixes and
-              preventive measures
-            </li>
+            <li>Performed website vulnerability assessments</li>
+            <li>Reviewed authentication, configuration, and access controls</li>
+            <li>Implemented security fixes and preventive measures</li>
           </ul>
         </div>
 
@@ -563,112 +421,71 @@
         </div>
 
         <div class="project-links">
-          <!-- Add GitHub link when available -->
-          <span class="project-link-pending">
-            Repository link coming soon
-          </span>
+          <span class="project-link-pending">Repository link coming soon</span>
         </div>
-
       </div>
     </article>
 
   </div>
 
-
-<!-- PROJECT 3: WI-FI SENSING -->
-<article class="project-card">
-
-  <div class="project-image">
-  <img
-    src="images/wifi.png"
-    alt="Wi-Fi sensing prototype hardware"
-    class="project-main-image"
-    loading="lazy"
-  >
-</div>
-
-  <div class="project-info">
-
-    <p class="project-category">
-      IoT / WIRELESS SENSING
-    </p>
-
-    <h3>
-      Wi-Fi CSI-Based Human Presence
-      and Movement Detection
-    </h3>
-
-    <p class="project-description">
-      Developing a portable home-safety
-      monitoring system that uses Wi-Fi
-      Channel State Information (CSI)
-      to detect human presence and
-      movement without relying on
-      cameras or microphones.
-    </p>
-
-    <p class="project-description">
-      The prototype architecture combines
-      ESP32-based wireless sensing with
-      Raspberry Pi processing and a
-      touchscreen interface.
-    </p>
-
-    <div class="project-achievements">
-      <h4>Development Highlights</h4>
-
-      <ul>
-        <li>
-          Configured ESP32 transmitter
-          and receiver hardware.
-        </li>
-
-        <li>
-          Successfully flashed and verified
-          wireless sensing firmware.
-        </li>
-
-        <li>
-          Established the foundation for
-          CSI-based sensing and processing.
-        </li>
-
-        <li>
-          Designed for initial single-room
-          movement detection, with future
-          mobile notifications planned.
-        </li>
-      </ul>
+  <article class="project-card">
+    <div class="project-image">
+      <img src="images/wifi.png"
+           alt="Wi-Fi sensing prototype hardware"
+           class="project-main-image" loading="lazy">
     </div>
 
-    <div class="project-technologies">
-      <span>ESP32</span>
-      <span>Wi-Fi CSI</span>
-      <span>Raspberry Pi 4</span>
-      <span>ESP-IDF</span>
-      <span>IoT</span>
-      <span>Wireless Sensing</span>
+    <div class="project-info">
+      <p class="project-category">IoT / WIRELESS SENSING</p>
+
+      <h3>Wi-Fi CSI-Based Human Presence and Movement Detection</h3>
+
+      <p class="project-description">
+        Developing a portable home-safety
+        monitoring system that uses Wi-Fi
+        Channel State Information (CSI)
+        to detect human presence and
+        movement without relying on
+        cameras or microphones.
+      </p>
+
+      <p class="project-description">
+        The prototype architecture combines
+        ESP32-based wireless sensing with
+        Raspberry Pi processing and a
+        touchscreen interface.
+      </p>
+
+      <div class="project-achievements">
+        <h4>Development Highlights</h4>
+        <ul>
+          <li>Configured ESP32 transmitter and receiver hardware.</li>
+          <li>Successfully flashed and verified wireless sensing firmware.</li>
+          <li>Established the foundation for CSI-based sensing and processing.</li>
+          <li>Designed for initial single-room movement detection, with future mobile notifications planned.</li>
+        </ul>
+      </div>
+
+      <div class="project-technologies">
+        <span>ESP32</span>
+        <span>Wi-Fi CSI</span>
+        <span>Raspberry Pi 4</span>
+        <span>ESP-IDF</span>
+        <span>IoT</span>
+        <span>Wireless Sensing</span>
+      </div>
+
+      <div class="project-links">
+        <span class="project-link-pending">Repository link coming soon</span>
+      </div>
     </div>
-
-    <div class="project-links">
-      <span class="project-link-pending">
-        Repository link coming soon
-      </span>
-    </div>
-
-  </div>
-
-</article>
+  </article>
 
 </section>
 
+<!-- EXPERIENCE SECTION -->
 
-    <!-- Experience -->
-    
-<!-- WORK EXPERIENCE -->
-<section id="experience"
-         class="content-section experience-section">
-
+<section id="experience" class="content-section experience-section">
   <div class="section-heading">
     <p class="section-label">MY CAREER JOURNEY</p>
     <h2>Work <span>Experience</span></h2>
@@ -680,60 +497,26 @@
 
   <div class="experience-timeline">
 
-    <!-- GOOGLE -->
     <article class="timeline-item">
-
       <div class="timeline-dot"></div>
 
       <div class="experience-card">
-
         <div class="experience-header">
           <div>
-            <p class="experience-company">
-              Google (via Adecco)
-            </p>
+            <p class="experience-company">Google (via Adecco)</p>
             <h3>Data validation Operator</h3>
           </div>
-
-          <span class="experience-date">
-            July 2026 – Present
-          </span>
+          <span class="experience-date">July 2026 – Present</span>
         </div>
 
-        <p class="experience-location">
-          📍 Michigan, USA
-        </p>
+        <p class="experience-location">📍 Michigan, USA</p>
 
         <ul class="experience-list">
-          <li>
-            Conduct quality assurance and validation
-             activities to evaluate system performance,
-              accuracy, and reliability.
-          </li>
-
-          <li>
-            Perform structured testing and data collection
-             in accordance with established procedures and
-              quality standards.
-          </li>
-
-          <li>
-            Report findings to production and
-            engineering teams to support root-cause
-            analysis and improvements.
-          </li>
-
-          <li>
-            Conduct regression testing across
-            repeated test cycles to evaluate
-            detection consistency.
-          </li>
-
-          <li>
-            Maintain confidentiality while
-            handling pre-release hardware and
-            sensitive biometric test data.
-          </li>
+          <li>Conduct quality assurance and validation activities to evaluate system performance, accuracy, and reliability.</li>
+          <li>Perform structured testing and data collection in accordance with established procedures and quality standards.</li>
+          <li>Report findings to production and engineering teams to support root-cause analysis and improvements.</li>
+          <li>Conduct regression testing across repeated test cycles to evaluate detection consistency.</li>
+          <li>Maintain confidentiality while handling pre-release hardware and sensitive biometric test data.</li>
         </ul>
 
         <div class="experience-tags">
@@ -742,61 +525,28 @@
           <span>Regression Testing</span>
           <span>Quality Control</span>
         </div>
-
       </div>
     </article>
 
-    <!-- COGNIZANT -->
     <article class="timeline-item">
-
       <div class="timeline-dot"></div>
 
       <div class="experience-card">
-
         <div class="experience-header">
           <div>
-            <p class="experience-company">
-              Cognizant Technology Solutions
-            </p>
+            <p class="experience-company">Cognizant Technology Solutions</p>
             <h3>QA Analyst</h3>
           </div>
-
-          <span class="experience-date">
-            June 2022 – July 2023
-          </span>
+          <span class="experience-date">June 2022 – July 2023</span>
         </div>
 
-        <p class="experience-location">
-          📍 India
-        </p>
+        <p class="experience-location">📍 India</p>
 
         <ul class="experience-list">
-          <li>
-            Designed and executed test procedures
-            for Omni 5.0 applications, increasing
-            test coverage by 40% and reducing
-            cycle time by 35%.
-          </li>
-
-          <li>
-            Performed functional, regression,
-            smoke, and exploratory testing,
-            improving defect detection by 30%
-            during UAT.
-          </li>
-
-          <li>
-            Maintained version-controlled testing
-            procedures and Jenkins execution
-            pipelines, improving build validation
-            efficiency by 30%.
-          </li>
-
-          <li>
-            Validated data using SQL Server
-            queries and prepared testing reports
-            for stakeholders.
-          </li>
+          <li>Designed and executed test procedures for Omni 5.0 applications, increasing test coverage by 40% and reducing cycle time by 35%.</li>
+          <li>Performed functional, regression, smoke, and exploratory testing, improving defect detection by 30% during UAT.</li>
+          <li>Maintained version-controlled testing procedures and Jenkins execution pipelines, improving build validation efficiency by 30%.</li>
+          <li>Validated data using SQL Server queries and prepared testing reports for stakeholders.</li>
         </ul>
 
         <div class="experience-tags">
@@ -806,59 +556,28 @@
           <span>SQL Server</span>
           <span>UAT</span>
         </div>
-
       </div>
     </article>
 
-    <!-- ASPIRE TECHNOLAB -->
     <article class="timeline-item">
-
       <div class="timeline-dot"></div>
 
       <div class="experience-card">
-
         <div class="experience-header">
           <div>
-            <p class="experience-company">
-              Aspire Technolab
-            </p>
+            <p class="experience-company">Aspire Technolab</p>
             <h3>Junior QA Tester</h3>
           </div>
-
-          <span class="experience-date">
-            August 2020 – May 2022
-          </span>
+          <span class="experience-date">August 2020 – May 2022</span>
         </div>
 
-        <p class="experience-location">
-          📍 India
-        </p>
+        <p class="experience-location">📍 India</p>
 
         <ul class="experience-list">
-          <li>
-            Developed and maintained regression
-            testing procedures, increasing
-            functional coverage by 35% and
-            reducing rework by 30%.
-          </li>
-
-          <li>
-            Validated backend workflows and
-            data accuracy, identifying over
-            90 defects and anomalies before release.
-          </li>
-
-          <li>
-            Helped improve application reliability
-            by 25% through structured validation
-            and defect reporting.
-          </li>
-
-          <li>
-            Configured test environments using
-            Jenkins, GitLab, and Docker, and
-            maintained testing documentation.
-          </li>
+          <li>Developed and maintained regression testing procedures, increasing functional coverage by 35% and reducing rework by 30%.</li>
+          <li>Validated backend workflows and data accuracy, identifying over 90 defects and anomalies before release.</li>
+          <li>Helped improve application reliability by 25% through structured validation and defect reporting.</li>
+          <li>Configured test environments using Jenkins, GitLab, and Docker, and maintained testing documentation.</li>
         </ul>
 
         <div class="experience-tags">
@@ -868,52 +587,31 @@
           <span>GitLab</span>
           <span>Docker</span>
         </div>
-
       </div>
     </article>
 
   </div>
 </section>
 
-
-    <!-- Education -->
-    
 <!-- EDUCATION SECTION -->
-<section id="education"
-         class="content-section education-section">
 
+<section id="education" class="content-section education-section">
   <div class="section-heading">
     <p class="section-label">ACADEMIC BACKGROUND</p>
     <h2>My <span>Education</span></h2>
-    <p>
-      My academic foundation in computer science
-      and engineering.
-    </p>
+    <p>My academic foundation in computer science and engineering.</p>
   </div>
 
   <div class="education-grid">
 
-    <!-- MASTER'S DEGREE -->
     <article class="education-card">
-
       <div class="education-icon">🎓</div>
+      <p class="education-level">MASTER'S DEGREE</p>
 
-      <p class="education-level">
-        MASTER'S DEGREE
-      </p>
+      <h3>Master of Science in Computer Science</h3>
+      <h4>Lawrence Technological University</h4>
 
-      <h3>
-        Master of Science
-        in Computer Science
-      </h3>
-
-      <h4>
-        Lawrence Technological University
-      </h4>
-
-      <p class="education-location">
-        📍 Southfield, Michigan, USA
-      </p>
+      <p class="education-location">📍 Southfield, Michigan, USA</p>
 
       <p class="education-description">
         Graduate education in Computer Science,
@@ -925,30 +623,16 @@
         <span>Computer Science</span>
         <span>Graduate Degree</span>
       </div>
-
     </article>
 
-    <!-- BACHELOR'S DEGREE -->
     <article class="education-card">
-
       <div class="education-icon">🎓</div>
+      <p class="education-level">BACHELOR'S DEGREE</p>
 
-      <p class="education-level">
-        BACHELOR'S DEGREE
-      </p>
+      <h3>Bachelor of Technology in Computer Science and Engineering</h3>
+      <h4>KL University</h4>
 
-      <h3>
-        Bachelor of Technology
-        in Computer Science and Engineering
-      </h3>
-
-      <h4>
-        KL University
-      </h4>
-
-      <p class="education-location">
-        📍 Telangana, India
-      </p>
+      <p class="education-location">📍 Telangana, India</p>
 
       <p class="education-description">
         Undergraduate education in Computer
@@ -960,18 +644,14 @@
         <span>Computer Science</span>
         <span>Engineering</span>
       </div>
-
     </article>
 
   </div>
 </section>
 
-    <!-- Resume -->
-    
 <!-- RESUME SECTION -->
-<section id="resume"
-         class="content-section resume-section">
 
+<section id="resume" class="content-section resume-section">
   <div class="section-heading">
     <p class="section-label">MY PROFESSIONAL PROFILE</p>
     <h2>My <span>Resume</span></h2>
@@ -984,9 +664,7 @@
   </div>
 
   <div class="resume-container">
-
     <div class="resume-card">
-
       <div class="resume-icon">📄</div>
 
       <h3>Kasi Pavan Kalyan Bogineni</h3>
@@ -1003,39 +681,25 @@
       </p>
 
       <div class="resume-buttons">
-
-        <a
-          href="assets/Kasi_Pavan_Kalyan_Bogineni_Resume.pdf"
-          class="btn"
-          download="Kasi_Pavan_Kalyan_Bogineni_Resume.pdf"
-        >
+        <a href="assets/Kasi_Pavan_Kalyan_Bogineni_Resume.pdf"
+           class="btn"
+           download="Kasi_Pavan_Kalyan_Bogineni_Resume.pdf">
           ↓ Download Resume
         </a>
 
-        <a
-          href="assets/Kasi_Pavan_Kalyan_Bogineni_Resume.pdf"
-          class="btn btn-outline"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a href="assets/Kasi_Pavan_Kalyan_Bogineni_Resume.pdf"
+           class="btn btn-outline"
+           target="_blank" rel="noopener noreferrer">
           View Resume
         </a>
-
       </div>
-
     </div>
-
   </div>
-
 </section>
 
-
-    <!-- Contact -->
-    
 <!-- CONTACT SECTION -->
-<section id="contact"
-         class="content-section contact-section">
 
+<section id="contact" class="content-section contact-section">
   <div class="section-heading">
     <p class="section-label">LET'S CONNECT</p>
     <h2>Get In <span>Touch</span></h2>
@@ -1049,55 +713,29 @@
 
   <div class="contact-container">
 
-    <!-- EMAIL -->
     <div class="contact-card">
-
       <div class="contact-icon">✉️</div>
-
       <h3>Email Me</h3>
-
-      <p>
-        The best way to contact me
-        for professional inquiries.
-      </p>
-
-      <a href="mailto:Kasipavan13@gmail.com">
-        Kasipavan13@gmail.com
-      </a>
-
+      <p>The best way to contact me for professional inquiries.</p>
+      <a href="mailto:Kasipavan13@gmail.com">Kasipavan13@gmail.com</a>
     </div>
 
-    <!-- LOCATION -->
     <div class="contact-card">
-
       <div class="contact-icon">📍</div>
-
       <h3>Location</h3>
-
       <p>Ypsilanti, Michigan, USA</p>
-
       <p>Open to Relocate</p>
-
     </div>
 
-    <!-- PROFESSIONAL PROFILES -->
     <div class="contact-card">
-
       <div class="contact-icon">💼</div>
-
       <h3>Professional Profiles</h3>
-
-      <p>
-        GitHub and LinkedIn profile links
-        will be added soon.
-      </p>
-
+      <p>GitHub and LinkedIn profile links will be added soon.</p>
     </div>
 
   </div>
 
   <div class="contact-message">
-
     <h3>Let's Work Together</h3>
 
     <p>
@@ -1106,42 +744,198 @@
       testing, and cybersecurity.
     </p>
 
-    <a
-      href="mailto:Kasipavan13@gmail.com?subject=Professional%20Opportunity"
-      class="btn"
-    >
+    <a href="mailto:Kasipavan13@gmail.com?subject=Professional%20Opportunity"
+       class="btn">
       Send Me an Email
     </a>
-
   </div>
-
 </section>
 
-  </main>
+</main>
 
-  <footer>
-  <p>
-    © 2026 Kasi Pavan Kalyan Bogineni.
-    All rights reserved.
-  </p>
+<!-- FOOTER -->
+
+<footer>
+  <p>© 2026 Kasi Pavan Kalyan Bogineni. All rights reserved.</p>
 
   <p>
     Quality Assurance | Cybersecurity |
     Machine Learning | Artificial intelligence
   </p>
+
+  <button type="button" id="privacySettings"
+          style="background:transparent;color:inherit;
+                 border:none;text-decoration:underline;
+                 cursor:pointer;padding:10px;">
+    Privacy Settings
+  </button>
 </footer>
 
 <!-- BACK TO TOP BUTTON -->
-<button
-  id="backToTop"
-  class="back-to-top"
-  type="button"
-  aria-label="Back to top"
->
+
+<button id="backToTop"
+        class="back-to-top"
+        type="button"
+        aria-label="Back to top">
   ↑
 </button>
 
-<!-- JAVASCRIPT -->
+<!-- GOOGLE ANALYTICS PRIVACY NOTICE -->
+
+<div id="analytics-consent"
+     role="region"
+     aria-label="Analytics privacy preferences"
+     hidden
+     style="position:fixed;
+            bottom:20px;
+            left:20px;
+            right:20px;
+            max-width:600px;
+            margin:auto;
+            background:#172033;
+            color:white;
+            padding:24px;
+            border-radius:12px;
+            border:1px solid #34435e;
+            box-shadow:0 8px 30px rgba(0,0,0,0.3);
+            z-index:9999;">
+
+  <h3 style="margin-bottom:10px;color:white;">
+    Website Privacy Preferences
+  </h3>
+
+  <p style="font-size:14px;line-height:1.6;color:#e2e8f0;">
+    With your permission, this website uses Google Analytics
+    to understand website traffic, including approximate city,
+    region, country, device information and page visits.
+    You can accept or decline optional analytics.
+  </p>
+
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;">
+
+    <button id="acceptAnalytics"
+            type="button"
+            style="background:#2563eb;
+                   color:white;
+                   padding:12px 20px;
+                   border:1px solid #2563eb;
+                   border-radius:8px;
+                   cursor:pointer;">
+      Accept Analytics
+    </button>
+
+    <button id="declineAnalytics"
+            type="button"
+            style="background:#334155;
+                   color:white;
+                   padding:12px 20px;
+                   border:1px solid #334155;
+                   border-radius:8px;
+                   cursor:pointer;">
+      Decline
+    </button>
+
+  </div>
+</div>
+
+<!-- GOOGLE ANALYTICS SCRIPT -->
+
+<script>
+(function () {
+  const measurementId = 'G-LC6D0053QG';
+  const consentKey = 'portfolio_analytics_consent';
+  const disableKey = 'ga-disable-' + measurementId;
+  const banner = document.getElementById('analytics-consent');
+
+  let analyticsLoaded = false;
+
+  function getConsent() {
+    try {
+      return localStorage.getItem(consentKey);
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function saveConsent(value) {
+    try {
+      localStorage.setItem(consentKey, value);
+    } catch (error) {
+      // Analytics preferences apply to the current page.
+    }
+  }
+
+  function loadAnalytics() {
+    window[disableKey] = false;
+
+    if (analyticsLoaded) {
+      return;
+    }
+
+    analyticsLoaded = true;
+
+    window.dataLayer = window.dataLayer || [];
+
+    window.gtag = function () {
+      window.dataLayer.push(arguments);
+    };
+
+    window.gtag('js', new Date());
+
+    window.gtag('config', measurementId, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+
+    const analyticsScript = document.createElement('script');
+
+    analyticsScript.async = true;
+
+    analyticsScript.src =
+      'https://www.googletagmanager.com/gtag/js?id='
+      + measurementId;
+
+    document.head.appendChild(analyticsScript);
+  }
+
+  function disableAnalytics() {
+    window[disableKey] = true;
+  }
+
+  document.getElementById('acceptAnalytics')
+    .addEventListener('click', function () {
+      saveConsent('accepted');
+      loadAnalytics();
+      banner.hidden = true;
+    });
+
+  document.getElementById('declineAnalytics')
+    .addEventListener('click', function () {
+      saveConsent('declined');
+      disableAnalytics();
+      banner.hidden = true;
+    });
+
+  document.getElementById('privacySettings')
+    .addEventListener('click', function () {
+      banner.hidden = false;
+    });
+
+  const consent = getConsent();
+
+  if (consent === 'accepted') {
+    loadAnalytics();
+  } else if (consent === 'declined') {
+    disableAnalytics();
+  } else {
+    disableAnalytics();
+    banner.hidden = false;
+  }
+})();
+</script>
+
+<!-- EXISTING JAVASCRIPT -->
+
 <script src="script.js" defer></script>
 
 </body>
