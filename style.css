@@ -1591,3 +1591,65 @@ body {
   inset: 0;
   z-index: 3;
 }
+
+/* Full-screen analytics consent popup */
+
+#analytics-consent:not([hidden]) {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100dvh !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 30px !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: #0f172a !important;
+    z-index: 999999 !important;
+    box-sizing: border-box;
+
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-y: auto;
+}
+
+#analytics-consent[hidden] {
+    display: none !important;
+}
+
+#analytics-consent h3 {
+    font-size: 32px !important;
+    margin-bottom: 25px !important;
+}
+
+#analytics-consent p {
+    font-size: 18px !important;
+    max-width: 650px;
+    line-height: 1.8 !important;
+}
+
+#analytics-consent > div {
+    display: flex !important;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    gap: 15px !important;
+    margin-top: 30px !important;
+}
+
+#acceptAnalytics,
+#declineAnalytics {
+    width: 100%;
+    min-height: 60px;
+    font-size: 18px !important;
+    font-weight: 600;
+    border-radius: 12px !important;
+    cursor: pointer;
+}
+
+body:has(#analytics-consent:not([hidden])) {
+    overflow: hidden;
+}
